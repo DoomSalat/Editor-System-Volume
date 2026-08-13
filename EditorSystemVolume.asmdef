@@ -1,0 +1,16 @@
+{
+    "name": "EditorSystemVolume",
+    "rootNamespace": "EditorSystemVolume",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferencedPackages": [],
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,12 @@
+{
+	"name": "dev.capitansalat.editorsystemvolume",
+	"version": "1.0.0",
+	"displayName": "Editor System Volume",
+	"description": "Scene View toolbar overlay that controls the operating system audio volume from inside the Unity Editor. Per-process on Windows/Linux, system-wide on macOS. Value persists across Editor sessions via EditorPrefs.",
+	"unity": "2022.3",
+	"author": {
+		"name": "Capitan Salat",
+		"url": "https://github.com/DoomSalat"
+	},
+	"dependencies": {}
+}
